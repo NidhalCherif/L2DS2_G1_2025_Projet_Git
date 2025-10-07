@@ -12,6 +12,11 @@
         Nom: <input type="text" name="nom" id="">
         <input type="submit" value="save" name="ok">
     </form>
+    <?php
+    if (isset($_POST['ok'])) {
+        echo ".........";
+    }
+    ?>
 </body>
 
 </html>
